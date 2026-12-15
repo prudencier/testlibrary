@@ -513,7 +513,7 @@ class IrSdkModule(reactContext: ReactApplicationContext) :
   ) {
     checkShelfOverlapInternal(referenceUri, "", direction, minimumOverlap, true, false, 0.0,
       promise, stronger) {
-      require(width.isFinite() && height.isFinite() && width in 1.0..640.0 && height in 1.0..640.0 &&
+      require(width.isFinite() && height.isFinite() && width in 1.0..800.0 && height in 1.0..800.0 &&
         width == width.toInt().toDouble() && height == height.toInt().toDouble()) { "Invalid preview size" }
       val count = width.toInt() * height.toInt()
       require(pixels.length == (count + 2) / 3 * 4) { "Invalid preview payload" }
